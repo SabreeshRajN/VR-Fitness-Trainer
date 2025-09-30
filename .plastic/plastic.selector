@@ -1,0 +1,4 @@
+repository "Fitness Trainer 2025-08-23_10-31-45/Fitness Trainer@13469845407711@cloud"
+  path "/"
+    br "/main"
+    co "/main"
